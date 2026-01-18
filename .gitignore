@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv
+venv
+*.log
+
+# Node
+node_modules/
+dist/
+.env
+
+# Project Specific
+backend/input/*
+!backend/input/.gitkeep
+backend/output/*
+!backend/output/.gitkeep
+backend/ffmpeg.exe
+backend/debug_error.log
+
+# System
+.DS_Store
+Thumbs.db
